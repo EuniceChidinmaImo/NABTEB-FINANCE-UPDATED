@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Sansation', sans-serif;
+}
+
+@font-face {
+  font-family:'Sansation';
+  src: url('/fonts/SansationRegular-OgJP.ttf');
+}
+@font-face {
+  font-family:'SansationBold';
+  src: url('/fonts/SansationBold-01jz.ttf');
+}
+@font-face {
+  font-family:'SansationItalic';
+  src: url('/fonts/SansationItalic-WrPA.ttf');
+}
+@font-face {
+  font-family:'SansationLight';
+  src: url('/fonts/SansationLight-a5E5.ttf');
+}
+
+

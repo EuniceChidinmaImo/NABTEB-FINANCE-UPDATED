@@ -1,0 +1,18 @@
+
+.recharts-wrapper{
+  width: 100%!important;
+}
+.budget-class .recharts-legend-wrapper{
+  bottom: -40px!important;
+  left: 0!important;
+  right: 0!important;
+  margin: auto;
+}
+.recharts-cartesian-axis-ticks  .recharts-text{
+  font-size: 13px!important;
+  font-weight: 800!important;
+}
+iframe{
+  width: -webkit-fill-available;
+  height: 700px;
+}
